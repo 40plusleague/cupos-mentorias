@@ -1,62 +1,62 @@
 {
   "Borja Rodríguez|league": {
-    "estado": "disponible",
+    "estado": "agotado",
     "racha": 0,
-    "actualizado": "2026-12-01T00:00:00.000Z",
-    "lectura": "disponible"
+    "actualizado": "2026-12-01T23:52:48.429Z",
+    "lectura": "agotado"
   },
   "Borja Rodríguez|accelerator": {
-    "estado": "disponible",
+    "estado": "agotado",
     "racha": 0,
-    "actualizado": "2026-12-01T00:00:00.000Z",
-    "lectura": "disponible"
+    "actualizado": "2026-12-01T23:52:52.965Z",
+    "lectura": "agotado"
   },
   "Eduardo Salado|league": {
-    "estado": "disponible",
+    "estado": "agotado",
     "racha": 0,
-    "actualizado": "2026-12-01T00:00:00.000Z",
-    "lectura": "disponible"
+    "actualizado": "2026-12-01T23:52:57.581Z",
+    "lectura": "agotado"
   },
   "Eduardo Salado|accelerator": {
     "estado": "disponible",
     "racha": 0,
-    "actualizado": "2026-12-01T00:00:00.000Z",
+    "actualizado": "2026-12-01T23:53:01.935Z",
     "lectura": "disponible"
   },
   "Melina Herzkovich|league": {
     "estado": "disponible",
     "racha": 0,
-    "actualizado": "2026-12-01T00:00:00.000Z",
+    "actualizado": "2026-12-01T23:53:06.314Z",
     "lectura": "disponible"
   },
   "Melina Herzkovich|accelerator": {
     "estado": "disponible",
     "racha": 0,
-    "actualizado": "2026-12-01T00:00:00.000Z",
+    "actualizado": "2026-12-01T23:53:10.665Z",
     "lectura": "disponible"
   },
   "Cynthia Robotti|league": {
     "estado": "disponible",
     "racha": 0,
-    "actualizado": "2026-12-01T00:00:00.000Z",
+    "actualizado": "2026-12-01T23:53:16.371Z",
     "lectura": "disponible"
   },
   "Cynthia Robotti|accelerator": {
     "estado": "disponible",
     "racha": 0,
-    "actualizado": "2026-12-01T00:00:00.000Z",
+    "actualizado": "2026-12-01T23:53:20.710Z",
     "lectura": "disponible"
   },
   "René Zuleta|league": {
     "estado": "disponible",
     "racha": 0,
-    "actualizado": "2026-12-01T00:00:00.000Z",
+    "actualizado": "2026-12-01T23:53:25.529Z",
     "lectura": "disponible"
   },
   "René Zuleta|accelerator": {
     "estado": "disponible",
     "racha": 0,
-    "actualizado": "2026-12-01T00:00:00.000Z",
+    "actualizado": "2026-12-01T23:53:29.628Z",
     "lectura": "disponible"
   }
 }
