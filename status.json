@@ -2,61 +2,61 @@
   "Borja Rodríguez|league": {
     "estado": "agotado",
     "racha": 0,
-    "actualizado": "2026-12-01T23:52:48.429Z",
+    "actualizado": "2026-12-02T20:09:22.924Z",
     "lectura": "agotado"
   },
   "Borja Rodríguez|accelerator": {
     "estado": "agotado",
     "racha": 0,
-    "actualizado": "2026-12-01T23:52:52.965Z",
+    "actualizado": "2026-12-02T20:09:27.385Z",
     "lectura": "agotado"
   },
   "Eduardo Salado|league": {
     "estado": "agotado",
     "racha": 0,
-    "actualizado": "2026-12-01T23:52:57.581Z",
+    "actualizado": "2026-12-02T20:09:31.918Z",
     "lectura": "agotado"
   },
   "Eduardo Salado|accelerator": {
-    "estado": "disponible",
+    "estado": "agotado",
     "racha": 0,
-    "actualizado": "2026-12-01T23:53:01.935Z",
-    "lectura": "disponible"
+    "actualizado": "2026-12-02T20:09:36.396Z",
+    "lectura": "agotado"
   },
   "Melina Herzkovich|league": {
     "estado": "disponible",
     "racha": 0,
-    "actualizado": "2026-12-01T23:53:06.314Z",
+    "actualizado": "2026-12-02T20:09:40.699Z",
     "lectura": "disponible"
   },
   "Melina Herzkovich|accelerator": {
     "estado": "disponible",
     "racha": 0,
-    "actualizado": "2026-12-01T23:53:10.665Z",
+    "actualizado": "2026-12-02T20:09:44.919Z",
     "lectura": "disponible"
   },
   "Cynthia Robotti|league": {
     "estado": "disponible",
     "racha": 0,
-    "actualizado": "2026-12-01T23:53:16.371Z",
+    "actualizado": "2026-12-02T20:09:50.640Z",
     "lectura": "disponible"
   },
   "Cynthia Robotti|accelerator": {
     "estado": "disponible",
     "racha": 0,
-    "actualizado": "2026-12-01T23:53:20.710Z",
+    "actualizado": "2026-12-02T20:09:55.024Z",
     "lectura": "disponible"
   },
   "René Zuleta|league": {
     "estado": "disponible",
     "racha": 0,
-    "actualizado": "2026-12-01T23:53:25.529Z",
+    "actualizado": "2026-12-02T20:10:00.045Z",
     "lectura": "disponible"
   },
   "René Zuleta|accelerator": {
     "estado": "disponible",
     "racha": 0,
-    "actualizado": "2026-12-01T23:53:29.628Z",
+    "actualizado": "2026-12-02T20:10:04.589Z",
     "lectura": "disponible"
   }
 }
