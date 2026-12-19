@@ -2,61 +2,61 @@
   "Borja Rodríguez|league": {
     "estado": "agotado",
     "racha": 0,
-    "actualizado": "2026-12-19T02:43:54.136Z",
+    "actualizado": "2026-12-19T08:41:19.978Z",
     "lectura": "agotado"
   },
   "Borja Rodríguez|accelerator": {
     "estado": "agotado",
     "racha": 0,
-    "actualizado": "2026-12-19T02:43:58.847Z",
+    "actualizado": "2026-12-19T08:41:24.329Z",
     "lectura": "agotado"
   },
   "Eduardo Salado|league": {
     "estado": "agotado",
     "racha": 0,
-    "actualizado": "2026-12-19T02:44:03.649Z",
+    "actualizado": "2026-12-19T08:41:28.711Z",
     "lectura": "agotado"
   },
   "Eduardo Salado|accelerator": {
     "estado": "agotado",
     "racha": 0,
-    "actualizado": "2026-12-19T02:44:08.239Z",
+    "actualizado": "2026-12-19T08:41:32.775Z",
     "lectura": "agotado"
   },
   "Melina Herzkovich|league": {
     "estado": "agotado",
     "racha": 0,
-    "actualizado": "2026-12-19T02:44:13.015Z",
+    "actualizado": "2026-12-19T08:41:36.826Z",
     "lectura": "agotado"
   },
   "Melina Herzkovich|accelerator": {
     "estado": "agotado",
     "racha": 0,
-    "actualizado": "2026-12-19T02:44:17.465Z",
+    "actualizado": "2026-12-19T08:41:40.861Z",
     "lectura": "agotado"
   },
   "Cynthia Robotti|league": {
     "estado": "agotado",
     "racha": 0,
-    "actualizado": "2026-12-19T02:44:23.128Z",
-    "lectura": "agotado"
+    "actualizado": "2026-12-19T08:42:25.887Z",
+    "lectura": "desconocido"
   },
   "Cynthia Robotti|accelerator": {
     "estado": "agotado",
     "racha": 0,
-    "actualizado": "2026-12-19T02:44:33.882Z",
+    "actualizado": "2026-12-19T08:42:30.069Z",
     "lectura": "agotado"
   },
   "René Zuleta|league": {
     "estado": "disponible",
     "racha": 0,
-    "actualizado": "2026-12-19T02:44:38.886Z",
+    "actualizado": "2026-12-19T08:42:34.159Z",
     "lectura": "disponible"
   },
   "René Zuleta|accelerator": {
     "estado": "disponible",
     "racha": 0,
-    "actualizado": "2026-12-19T02:44:43.715Z",
+    "actualizado": "2026-12-19T08:42:38.156Z",
     "lectura": "disponible"
   }
 }
